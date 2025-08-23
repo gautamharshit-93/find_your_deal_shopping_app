@@ -1,4 +1,6 @@
-# FYD (Find Your Deal) - E-commerce App
+# FYD (Find Your Deal) - E-commerce App 
+Explained Video - https://www.youtube.com/watch?v=QHXb4xjmW1U
+Working Video - https://www.youtube.com/watch?v=yOyZcBYYhb8&t=64s
 Welcome to FYD, your go-to solution for finding the best deals on a wide range of products! FYD is an E-commerce app developed using Dart programming language and powered by Firebase for seamless data storage and authentication.
 
 ## Introduction
